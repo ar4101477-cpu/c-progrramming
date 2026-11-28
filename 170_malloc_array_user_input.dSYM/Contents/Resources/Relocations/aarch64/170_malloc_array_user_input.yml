@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/adityaraut/c programming/170_malloc_array_user_input'
+relocations:     []
+...
